@@ -1,0 +1,2376 @@
+<?xml version='1.0' encoding='utf-8'?>
+<OpenDRIVE>
+  <header revMajor="1" revMinor="6" name="Rajagiri Campus" version="2.00" north="300" south="-310" east="240" west="-225" vendor="AVT" />
+  <road name="Pappakudath Road northwest" id="1" junction="-1" rule="LHT" length="196.058670351">
+    <link>
+      <successor elementType="junction" elementId="1004" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="-76" y="275" hdg="-1.2490457724" length="72.7783553363">
+        <paramPoly3 aU="0" bU="72.7323861839" cU="0.345236197298" dU="-0.345236197298" aV="0" bV="0" cV="-7.07817185587" dV="7.07817185587" pRange="normalized" />
+      </geometry>
+      <geometry s="72.7783553363" x="-53" y="206" hdg="-1.15157348022" length="50.6388855541">
+        <paramPoly3 aU="0" bU="50.6063237155" cU="-0.463938825376" dU="0.2237276117" aV="0" bV="0" cV="9.68405680807" dV="-4.75914955497" pRange="normalized" />
+      </geometry>
+      <geometry s="123.41724089" x="-28" y="162" hdg="-1.05080959635" length="30.0217496612">
+        <paramPoly3 aU="0" bU="30.0166620396" cU="0.0413494045915" dU="-0.041512013345" aV="0" bV="0" cV="-1.28785209857" dV="1.38665451533" pRange="normalized" />
+      </geometry>
+      <geometry s="153.438990552" x="-13" y="136" hdg="-0.998005730135" length="42.6196797995">
+        <paramPoly3 aU="0" bU="42.6127194189" cU="-0.104442265227" dU="0.0522211326136" aV="0" bV="0" cV="4.2179814589" dV="-2.10899072945" pRange="normalized" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneSection s="0">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+            <roadMark sOffset="0" type="solid" weight="standard" color="white" width="0.12" laneChange="none" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false">
+            <roadMark sOffset="0" type="broken" weight="standard" color="yellow" width="0.12" laneChange="none" />
+          </lane>
+        </center>
+        <right>
+          <lane id="-1" type="driving" level="false">
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+            <roadMark sOffset="0" type="solid" weight="standard" color="white" width="0.12" laneChange="none" />
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="Pappakudath Road northeast" id="2" junction="-1" rule="LHT" length="84.9948857933">
+    <link>
+      <predecessor elementType="junction" elementId="1004" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="32.4726860566" y="96.3586242642" hdg="0.471459950061" length="37.9394828031">
+        <paramPoly3 aU="0" bU="37.9049870473" cU="-0.0181867783357" dU="-0.0220875208578" aV="0" bV="0" cV="-8.0281514998" dV="6.28127670195" pRange="normalized" />
+      </geometry>
+      <geometry s="37.9394828031" x="67" y="112" hdg="0.545066248336" length="47.0554029901">
+        <paramPoly3 aU="0" bU="47.0106370942" cU="-0.672861362932" dU="0.336430681466" aV="0" bV="0" cV="11.2282600155" dV="-5.61413000776" pRange="normalized" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneSection s="0">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+            <roadMark sOffset="0" type="solid" weight="standard" color="white" width="0.12" laneChange="none" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false">
+            <roadMark sOffset="0" type="broken" weight="standard" color="yellow" width="0.12" laneChange="none" />
+          </lane>
+        </center>
+        <right>
+          <lane id="-1" type="driving" level="false">
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+            <roadMark sOffset="0" type="solid" weight="standard" color="white" width="0.12" laneChange="none" />
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="Campus entry gate" id="3" junction="-1" rule="LHT" length="33.1524660236">
+    <link>
+      <predecessor elementType="junction" elementId="1000" />
+      <successor elementType="junction" elementId="1004" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="4.00916416639" y="45.8249561122" hdg="1.4835298642" length="14.5754000418">
+        <paramPoly3 aU="0" bU="14.4731439373" cU="-1.90606897106" dU="1.07996964863" aV="0" bV="0" cV="-10.4298254781" dV="5.61006731925" pRange="normalized" />
+      </geometry>
+      <geometry s="14.5754000418" x="10" y="59" hdg="1.20139297308" length="18.5770659818">
+        <paramPoly3 aU="0" bU="18.5729949498" cU="-0.0610941743982" dU="0.0305470871991" aV="0" bV="0" cV="2.12957147617" dV="-1.06478573808" pRange="normalized" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneSection s="0">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+            <roadMark sOffset="0" type="solid" weight="standard" color="white" width="0.12" laneChange="none" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false">
+            <roadMark sOffset="0" type="broken" weight="standard" color="yellow" width="0.12" laneChange="none" />
+          </lane>
+        </center>
+        <right>
+          <lane id="-1" type="driving" level="false">
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+            <roadMark sOffset="0" type="solid" weight="standard" color="white" width="0.12" laneChange="none" />
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="Divided engineering corridor carriageway A" id="4" junction="-1" rule="LHT" length="60.2571111656">
+    <link>
+      <predecessor elementType="junction" elementId="1001" />
+      <successor elementType="junction" elementId="1005" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="43.2258605562" y="15.732926593" hdg="0.349065850399" length="36.3011285107">
+        <paramPoly3 aU="0" bU="36.2864676148" cU="0.121748416652" dU="-0.13330007449" aV="0" bV="0" cV="-0.618835796664" dV="1.53437076338" pRange="normalized" />
+      </geometry>
+      <geometry s="36.3011285107" x="77" y="29" hdg="0.441945773857" length="23.9559826549">
+        <paramPoly3 aU="0" bU="23.9486841883" cU="-0.109548537606" dU="0.0547742688031" aV="0" bV="0" cV="3.23761832828" dV="-1.61880916414" pRange="normalized" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneOffset s="0" a="1.15" b="0" c="0" d="0" />
+      <laneSection s="0">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+            <roadMark sOffset="0" type="solid" weight="standard" color="white" width="0.12" laneChange="none" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false">
+            <roadMark sOffset="0" type="solid" weight="standard" color="yellow" width="0.12" laneChange="none" />
+          </lane>
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="Divided avenue past The Woods and Chavara Hall carriageway A" id="5" junction="-1" rule="LHT" length="139.021560969">
+    <link>
+      <predecessor elementType="junction" elementId="1002" />
+      <successor elementType="junction" elementId="1006" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="2.81668763804e-15" y="-46" hdg="-1.57079632679" length="65.0439990807">
+        <paramPoly3 aU="0" bU="65" cU="0.33047244299" dU="-0.33047244299" aV="0" bV="0" cV="-6.54615960339" dV="6.54615960339" pRange="normalized" />
+      </geometry>
+      <geometry s="65.0439990807" x="0" y="-111" hdg="-1.46991515463" length="45.6347796852">
+        <paramPoly3 aU="0" bU="44.9110231458" cU="6.39586544712" dU="-6.62420168613" aV="0" bV="0" cV="-10.6359672883" dV="15.1589630647" pRange="normalized" />
+      </geometry>
+      <geometry s="110.678778766" x="9" y="-155" hdg="-0.900720879023" length="28.3427822034">
+        <paramPoly3 aU="0" bU="27.9534631898" cU="-6.01944332529" dU="3.00972166265" aV="0" bV="0" cV="25.2353611371" dV="-12.6176805686" pRange="normalized" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneOffset s="0" a="1.15" b="0" c="0" d="0" />
+      <laneSection s="0">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+            <roadMark sOffset="0" type="solid" weight="standard" color="white" width="0.12" laneChange="none" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false">
+            <roadMark sOffset="0" type="solid" weight="standard" color="yellow" width="0.12" laneChange="none" />
+          </lane>
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="Divided western corridor carriageway A" id="6" junction="-1" rule="LHT" length="28.522216943">
+    <link>
+      <predecessor elementType="junction" elementId="1003" />
+      <successor elementType="junction" elementId="1007" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="-44.4325880093" y="-11.9056760747" hdg="-2.87979326579" length="28.522216943">
+        <paramPoly3 aU="0" bU="28.5157858315" cU="-0.113857623547" dU="0.0631450165904" aV="0" bV="0" cV="3.62262654662" dV="-1.92273010584" pRange="normalized" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneOffset s="0" a="1.15" b="0" c="0" d="0" />
+      <laneSection s="0">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+            <roadMark sOffset="0" type="solid" weight="standard" color="white" width="0.12" laneChange="none" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false">
+            <roadMark sOffset="0" type="solid" weight="standard" color="yellow" width="0.12" laneChange="none" />
+          </lane>
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="Divided approach to TRUE CODE carriageway A" id="7" junction="-1" rule="LHT" length="21.9537061508">
+    <link>
+      <predecessor elementType="junction" elementId="1007" />
+      <successor elementType="junction" elementId="1008" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="-97.9067686282" y="-30.1774731526" hdg="-2.79127844135" length="21.9537061508">
+        <paramPoly3 aU="0" bU="21.9471516005" cU="-0.135746390108" dU="0.0854336755042" aV="0" bV="0" cV="3.63923589221" dV="-2.15400520964" pRange="normalized" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneOffset s="0" a="1.15" b="0" c="0" d="0" />
+      <laneSection s="0">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+            <roadMark sOffset="0" type="solid" weight="standard" color="white" width="0.12" laneChange="none" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false">
+            <roadMark sOffset="0" type="solid" weight="standard" color="yellow" width="0.12" laneChange="none" />
+          </lane>
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="RSET and Department of CSE" id="8" junction="-1" rule="LHT" length="62.501974867">
+    <link>
+      <predecessor elementType="junction" elementId="1005" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="130.230478953" y="42.5055774421" hdg="-0.278299659005" length="16.4015212082">
+        <paramPoly3 aU="0" bU="16.4005494464" cU="0.0072891392105" dU="-0.0072891392105" aV="0" bV="0" cV="-0.488915784708" dV="0.488915784708" pRange="normalized" />
+      </geometry>
+      <geometry s="16.4015212082" x="146" y="38" hdg="-0.24848430244" length="46.1004536588">
+        <paramPoly3 aU="0" bU="46.0977222865" cU="-0.040975787565" dU="0.0204878937825" aV="0" bV="0" cV="2.74843280569" dV="-1.37421640285" pRange="normalized" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneSection s="0">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+            <roadMark sOffset="0" type="solid" weight="standard" color="white" width="0.12" laneChange="none" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false">
+            <roadMark sOffset="0" type="broken" weight="standard" color="yellow" width="0.12" laneChange="none" />
+          </lane>
+        </center>
+        <right>
+          <lane id="-1" type="driving" level="false">
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+            <roadMark sOffset="0" type="solid" weight="standard" color="white" width="0.12" laneChange="none" />
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="Amphitheater, parking and football ground" id="9" junction="-1" rule="LHT" length="92.3842987399">
+    <link>
+      <predecessor elementType="junction" elementId="1005" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="121.221507858" y="65.1907177604" hdg="1.03436086919" length="25.2773055627">
+        <paramPoly3 aU="0" bU="25.2771567476" cU="0.000208879920088" dU="-0.000731958501284" aV="0" bV="0" cV="0.18803099272" dV="-0.0254160949865" pRange="normalized" />
+      </geometry>
+      <geometry s="25.2773055627" x="134" y="87" hdg="1.0462222005" length="32.2631479691">
+        <paramPoly3 aU="0" bU="32.2490309932" cU="0.0937669184689" dU="-0.0942419989782" aV="0" bV="0" cV="3.00115640532" dV="-2.82610913616" pRange="normalized" />
+      </geometry>
+      <geometry s="57.5404535319" x="150" y="115" hdg="0.969368613854" length="34.8438452081">
+        <paramPoly3 aU="0" bU="34.8281495345" cU="-0.235662676158" dU="0.117831338079" aV="0" bV="0" cV="-5.72496662024" dV="2.86248331012" pRange="normalized" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneSection s="0">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+            <roadMark sOffset="0" type="solid" weight="standard" color="white" width="0.12" laneChange="none" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false">
+            <roadMark sOffset="0" type="broken" weight="standard" color="yellow" width="0.12" laneChange="none" />
+          </lane>
+        </center>
+        <right>
+          <lane id="-1" type="driving" level="false">
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+            <roadMark sOffset="0" type="solid" weight="standard" color="white" width="0.12" laneChange="none" />
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="South-facing dead-end spur" id="10" junction="-1" rule="LHT" length="22">
+    <link>
+      <predecessor elementType="junction" elementId="1007" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="-81" y="-44" hdg="-1.57079632679" length="22">
+        <line />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneSection s="0">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+            <roadMark sOffset="0" type="solid" weight="standard" color="white" width="0.12" laneChange="none" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false">
+            <roadMark sOffset="0" type="broken" weight="standard" color="yellow" width="0.12" laneChange="none" />
+          </lane>
+        </center>
+        <right>
+          <lane id="-1" type="driving" level="false">
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+            <roadMark sOffset="0" type="solid" weight="standard" color="white" width="0.12" laneChange="none" />
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="College of Social Sciences and water body" id="12" junction="-1" rule="LHT" length="107.645658779">
+    <link>
+      <predecessor elementType="junction" elementId="1008" />
+      <successor elementType="junction" elementId="1010" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="-136.225077699" y="-32.5873575521" hdg="2.07014304848" length="25.1171120477">
+        <paramPoly3 aU="0" bU="24.5898922584" cU="4.14474542084" dU="-4.14474542084" aV="0" bV="0" cV="-13.6623121056" dV="13.6623121056" pRange="normalized" />
+      </geometry>
+      <geometry s="25.1171120477" x="-148" y="-11" hdg="2.65923568736" length="29.2989943136">
+        <paramPoly3 aU="0" bU="28.1602556807" cU="-0.919114582573" dU="-3.82743288316" aV="0" bV="0" cV="23.0052168373" dV="-7.35918642613" pRange="normalized" />
+      </geometry>
+      <geometry s="54.4161063612" x="-176" y="-14" hdg="-2.60818963606" length="24.9784014576">
+        <paramPoly3 aU="0" bU="24.4131112315" cU="0.112208425005" dU="-2.30084418948" aV="0" bV="0" cV="13.5322432789" dV="-3.42914027947" pRange="normalized" />
+      </geometry>
+      <geometry s="79.3945078188" x="-190" y="-34" hdg="-1.85054072529" length="28.2511509599">
+        <paramPoly3 aU="0" bU="28.0512483795" cU="-3.04502931064" dU="1.52251465532" aV="0" bV="0" cV="18.2317111254" dV="-9.11585556271" pRange="normalized" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneSection s="0">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+            <roadMark sOffset="0" type="solid" weight="standard" color="white" width="0.12" laneChange="none" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false">
+            <roadMark sOffset="0" type="broken" weight="standard" color="yellow" width="0.12" laneChange="none" />
+          </lane>
+        </center>
+        <right>
+          <lane id="-1" type="driving" level="false">
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+            <roadMark sOffset="0" type="solid" weight="standard" color="white" width="0.12" laneChange="none" />
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="MBA College and RCBS return" id="13" junction="-1" rule="LHT" length="111.275624351">
+    <link>
+      <predecessor elementType="junction" elementId="1010" />
+      <successor elementType="junction" elementId="1008" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="-187.291794942" y="-83.9771783987" hdg="-1.50636948737" length="20.4990006152">
+        <paramPoly3 aU="0" bU="20.064449134" cU="3.4179073373" dU="-3.4179073373" aV="0" bV="0" cV="-11.2015519131" dV="11.2015519131" pRange="normalized" />
+      </geometry>
+      <geometry s="20.4990006152" x="-186" y="-104" hdg="-0.914060020883" length="26.5202505502">
+        <paramPoly3 aU="0" bU="25.2982212813" cU="1.44263028122" dU="-5.75209203421" aV="0" bV="0" cV="19.5537874325" dV="-5.43033270428" pRange="normalized" />
+      </geometry>
+      <geometry s="47.0192511655" x="-162" y="-112" hdg="0.210098356805" length="16.7996746893">
+        <paramPoly3 aU="0" bU="16.2788205961" cU="-0.664413999701" dU="-1.58416467471" aV="0" bV="0" cV="12.0773121073" dV="-3.82187077332" pRange="normalized" />
+      </geometry>
+      <geometry s="63.8189258547" x="-150" y="-101" hdg="1.10393332804" length="19.2687932357">
+        <paramPoly3 aU="0" bU="19.1049731745" cU="-3.42851225783" dU="2.19042097788" aV="0" bV="0" cV="17.0050617145" dV="-10.2393739176" pRange="normalized" />
+      </geometry>
+      <geometry s="83.0877190905" x="-148" y="-82" hdg="1.27710885627" length="28.1879052607">
+        <paramPoly3 aU="0" bU="28.115721669" cU="-1.43394413497" dU="0.934276647333" aV="0" bV="0" cV="-13.9196106387" dV="8.64255119041" pRange="normalized" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneSection s="0">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+            <roadMark sOffset="0" type="solid" weight="standard" color="white" width="0.12" laneChange="none" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false">
+            <roadMark sOffset="0" type="broken" weight="standard" color="yellow" width="0.12" laneChange="none" />
+          </lane>
+        </center>
+        <right>
+          <lane id="-1" type="driving" level="false">
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+            <roadMark sOffset="0" type="solid" weight="standard" color="white" width="0.12" laneChange="none" />
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="Innovation and Entrepreneurship to Auditorium" id="14" junction="-1" rule="LHT" length="109.681019637">
+    <link>
+      <predecessor elementType="junction" elementId="1006" />
+      <successor elementType="junction" elementId="1009" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="62.9707886772" y="-173.935674292" hdg="-0.062418809996" length="38.0976202776">
+        <paramPoly3 aU="0" bU="38.085198627" cU="0.0726706467753" dU="-0.0739477557193" aV="0" bV="0" cV="3.34841820091" dV="-3.03652677014" pRange="normalized" />
+      </geometry>
+      <geometry s="38.0976202776" x="101" y="-176" hdg="-0.125812485036" length="46.5757021746">
+        <paramPoly3 aU="0" bU="45.8911756223" cU="6.00281494521" dU="-6.12034107366" aV="0" bV="0" cV="13.4540048832" dV="-16.7362315681" pRange="normalized" />
+      </geometry>
+      <geometry s="84.6733224522" x="146" y="-185" hdg="-0.658369397546" length="25.0076971848">
+        <paramPoly3 aU="0" bU="24.6742416418" cU="-5.15100755019" dU="2.57550377509" aV="0" bV="0" cV="-21.9512173053" dV="10.9756086527" pRange="normalized" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneSection s="0">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+            <roadMark sOffset="0" type="solid" weight="standard" color="white" width="0.12" laneChange="none" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false">
+            <roadMark sOffset="0" type="broken" weight="standard" color="yellow" width="0.12" laneChange="none" />
+          </lane>
+        </center>
+        <right>
+          <lane id="-1" type="driving" level="false">
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+            <roadMark sOffset="0" type="solid" weight="standard" color="white" width="0.12" laneChange="none" />
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="Auditorium south perimeter and Chavara return" id="15" junction="-1" rule="LHT" length="194.810067288">
+    <link>
+      <predecessor elementType="junction" elementId="1009" />
+      <successor elementType="junction" elementId="1006" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="157.053985562" y="-228.933295074" hdg="-1.99562848971" length="34.4814370228">
+        <paramPoly3 aU="0" bU="34.0977222865" cU="2.94896640077" dU="-2.94896640077" aV="0" bV="0" cV="13.8711813447" dV="-13.8711813447" pRange="normalized" />
+      </geometry>
+      <geometry s="34.4814370228" x="143" y="-260" hdg="-2.41458418114" length="47.4593376922">
+        <paramPoly3 aU="0" bU="46.1735855225" cU="3.29800399001" dU="-7.29136023722" aV="0" bV="0" cV="-22.0369264388" dV="3.25320321125" pRange="normalized" />
+      </geometry>
+      <geometry s="81.940774715" x="99" y="-274" hdg="3.03082424471" length="48.6958091481">
+        <paramPoly3 aU="0" bU="47.5078940809" cU="1.79010517423" dU="-5.89626101607" aV="0" bV="0" cV="-24.1761995984" dV="4.85550815558" pRange="normalized" />
+      </geometry>
+      <geometry s="130.636583863" x="58" y="-250" hdg="2.23967259534" length="38.1168958876">
+        <paramPoly3 aU="0" bU="37.6430604494" cU="-2.51997478866" dU="-0.0592492461028" aV="0" bV="0" cV="-21.9616302956" dV="8.26756676851" pRange="normalized" />
+      </geometry>
+      <geometry s="168.753479751" x="47" y="-214" hdg="1.70687652674" length="26.0565875369">
+        <paramPoly3 aU="0" bU="26.0121933088" cU="-0.668357484416" dU="0.334178742208" aV="0" bV="0" cV="-8.31234471188" dV="4.15617235594" pRange="normalized" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneSection s="0">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+            <roadMark sOffset="0" type="solid" weight="standard" color="white" width="0.12" laneChange="none" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false">
+            <roadMark sOffset="0" type="broken" weight="standard" color="yellow" width="0.12" laneChange="none" />
+          </lane>
+        </center>
+        <right>
+          <lane id="-1" type="driving" level="false">
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+            <roadMark sOffset="0" type="solid" weight="standard" color="white" width="0.12" laneChange="none" />
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="Clockwise roundabout sector 1" id="20" junction="-1" rule="LHT" length="7.29547627334">
+    <link>
+      <predecessor elementType="junction" elementId="1000" />
+      <successor elementType="junction" elementId="1001" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="10.3283743813" y="19.4248470429" hdg="-0.488692190558" length="7.29547627334">
+        <arc curvature="-0.0454545454545" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneOffset s="0" a="-1.625" b="0" c="0" d="0" />
+      <laneSection s="0">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+            <roadMark sOffset="0" type="solid" weight="standard" color="white" width="0.12" laneChange="none" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false">
+            <roadMark sOffset="0" type="solid" weight="standard" color="white" width="0.12" laneChange="none" />
+          </lane>
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="Clockwise roundabout sector 2" id="21" junction="-1" rule="LHT" length="24.5742358681">
+    <link>
+      <predecessor elementType="junction" elementId="1001" />
+      <successor elementType="junction" elementId="1002" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="21.9698497646" y="-1.15139103734" hdg="-1.62315620435" length="24.5742358681">
+        <arc curvature="-0.0454545454545" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneOffset s="0" a="-1.625" b="0" c="0" d="0" />
+      <laneSection s="0">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+            <roadMark sOffset="0" type="solid" weight="standard" color="white" width="0.12" laneChange="none" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false">
+            <roadMark sOffset="0" type="solid" weight="standard" color="white" width="0.12" laneChange="none" />
+          </lane>
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="Clockwise roundabout sector 3" id="22" junction="-1" rule="LHT" length="11.1352006277">
+    <link>
+      <predecessor elementType="junction" elementId="1002" />
+      <successor elementType="junction" elementId="1003" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="-8.59608482676" y="-20.251106776" hdg="2.74016692563" length="11.1352006277">
+        <arc curvature="-0.0454545454545" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneOffset s="0" a="-1.625" b="0" c="0" d="0" />
+      <laneSection s="0">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+            <roadMark sOffset="0" type="solid" weight="standard" color="white" width="0.12" laneChange="none" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false">
+            <roadMark sOffset="0" type="solid" weight="standard" color="white" width="0.12" laneChange="none" />
+          </lane>
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="Clockwise roundabout sector 4" id="23" junction="-1" rule="LHT" length="24.5742358681">
+    <link>
+      <predecessor elementType="junction" elementId="1003" />
+      <successor elementType="junction" elementId="1000" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="-21.7858975123" y="3.06180822112" hdg="1.43116998664" length="24.5742358681">
+        <arc curvature="-0.0454545454545" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneOffset s="0" a="-1.625" b="0" c="0" d="0" />
+      <laneSection s="0">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+            <roadMark sOffset="0" type="solid" weight="standard" color="white" width="0.12" laneChange="none" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false">
+            <roadMark sOffset="0" type="solid" weight="standard" color="white" width="0.12" laneChange="none" />
+          </lane>
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="Divided engineering corridor carriageway B" id="34" junction="-1" rule="LHT" length="60.2571111656">
+    <link>
+      <predecessor elementType="junction" elementId="1001" />
+      <successor elementType="junction" elementId="1005" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="43.2258605562" y="15.732926593" hdg="0.349065850399" length="36.3011285107">
+        <paramPoly3 aU="0" bU="36.2864676148" cU="0.121748416652" dU="-0.13330007449" aV="0" bV="0" cV="-0.618835796664" dV="1.53437076338" pRange="normalized" />
+      </geometry>
+      <geometry s="36.3011285107" x="77" y="29" hdg="0.441945773857" length="23.9559826549">
+        <paramPoly3 aU="0" bU="23.9486841883" cU="-0.109548537606" dU="0.0547742688031" aV="0" bV="0" cV="3.23761832828" dV="-1.61880916414" pRange="normalized" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneOffset s="0" a="-1.15" b="0" c="0" d="0" />
+      <laneSection s="0">
+        <center>
+          <lane id="0" type="none" level="false">
+            <roadMark sOffset="0" type="solid" weight="standard" color="yellow" width="0.12" laneChange="none" />
+          </lane>
+        </center>
+        <right>
+          <lane id="-1" type="driving" level="false">
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+            <roadMark sOffset="0" type="solid" weight="standard" color="white" width="0.12" laneChange="none" />
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="Divided avenue past The Woods and Chavara Hall carriageway B" id="35" junction="-1" rule="LHT" length="139.021560969">
+    <link>
+      <predecessor elementType="junction" elementId="1002" />
+      <successor elementType="junction" elementId="1006" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="2.81668763804e-15" y="-46" hdg="-1.57079632679" length="65.0439990807">
+        <paramPoly3 aU="0" bU="65" cU="0.33047244299" dU="-0.33047244299" aV="0" bV="0" cV="-6.54615960339" dV="6.54615960339" pRange="normalized" />
+      </geometry>
+      <geometry s="65.0439990807" x="0" y="-111" hdg="-1.46991515463" length="45.6347796852">
+        <paramPoly3 aU="0" bU="44.9110231458" cU="6.39586544712" dU="-6.62420168613" aV="0" bV="0" cV="-10.6359672883" dV="15.1589630647" pRange="normalized" />
+      </geometry>
+      <geometry s="110.678778766" x="9" y="-155" hdg="-0.900720879023" length="28.3427822034">
+        <paramPoly3 aU="0" bU="27.9534631898" cU="-6.01944332529" dU="3.00972166265" aV="0" bV="0" cV="25.2353611371" dV="-12.6176805686" pRange="normalized" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneOffset s="0" a="-1.15" b="0" c="0" d="0" />
+      <laneSection s="0">
+        <center>
+          <lane id="0" type="none" level="false">
+            <roadMark sOffset="0" type="solid" weight="standard" color="yellow" width="0.12" laneChange="none" />
+          </lane>
+        </center>
+        <right>
+          <lane id="-1" type="driving" level="false">
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+            <roadMark sOffset="0" type="solid" weight="standard" color="white" width="0.12" laneChange="none" />
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="Divided western corridor carriageway B" id="36" junction="-1" rule="LHT" length="28.522216943">
+    <link>
+      <predecessor elementType="junction" elementId="1003" />
+      <successor elementType="junction" elementId="1007" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="-44.4325880093" y="-11.9056760747" hdg="-2.87979326579" length="28.522216943">
+        <paramPoly3 aU="0" bU="28.5157858315" cU="-0.113857623547" dU="0.0631450165904" aV="0" bV="0" cV="3.62262654662" dV="-1.92273010584" pRange="normalized" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneOffset s="0" a="-1.15" b="0" c="0" d="0" />
+      <laneSection s="0">
+        <center>
+          <lane id="0" type="none" level="false">
+            <roadMark sOffset="0" type="solid" weight="standard" color="yellow" width="0.12" laneChange="none" />
+          </lane>
+        </center>
+        <right>
+          <lane id="-1" type="driving" level="false">
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+            <roadMark sOffset="0" type="solid" weight="standard" color="white" width="0.12" laneChange="none" />
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="Divided approach to TRUE CODE carriageway B" id="37" junction="-1" rule="LHT" length="21.9537061508">
+    <link>
+      <predecessor elementType="junction" elementId="1007" />
+      <successor elementType="junction" elementId="1008" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="-97.9067686282" y="-30.1774731526" hdg="-2.79127844135" length="21.9537061508">
+        <paramPoly3 aU="0" bU="21.9471516005" cU="-0.135746390108" dU="0.0854336755042" aV="0" bV="0" cV="3.63923589221" dV="-2.15400520964" pRange="normalized" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneOffset s="0" a="-1.15" b="0" c="0" d="0" />
+      <laneSection s="0">
+        <center>
+          <lane id="0" type="none" level="false">
+            <roadMark sOffset="0" type="solid" weight="standard" color="yellow" width="0.12" laneChange="none" />
+          </lane>
+        </center>
+        <right>
+          <lane id="-1" type="driving" level="false">
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+            <roadMark sOffset="0" type="solid" weight="standard" color="white" width="0.12" laneChange="none" />
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="Clockwise roundabout sector 4 to Clockwise roundabout sector 1" id="100" junction="1000" rule="LHT" length="17.6627320302">
+    <link>
+      <predecessor elementType="road" elementId="23" contactPoint="end" />
+      <successor elementType="road" elementId="20" contactPoint="start" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="-6.79837387625" y="20.9232433585" hdg="0.314159265359" length="17.6627320302">
+        <arc curvature="-0.0454545454545" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneOffset s="0" a="-1.625" b="0" c="0" d="0" />
+      <laneSection s="0">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <link>
+              <predecessor id="1" />
+              <successor id="1" />
+            </link>
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false" />
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="Clockwise roundabout sector 4 to Campus entry gate" id="101" junction="1000" rule="LHT" length="28.3911662893">
+    <link>
+      <predecessor elementType="road" elementId="23" contactPoint="end" />
+      <successor elementType="road" elementId="3" contactPoint="start" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="-6.79837387625" y="20.9232433585" hdg="0.314159265359" length="28.3911662893">
+        <paramPoly3 aU="0" bU="27" cU="-18.6328860547" dU="8.11069757832" aV="0" bV="0" cV="29.7963093035" dV="-8.81814796093" pRange="normalized" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneOffset s="0" a="-1.625" b="0" c="0" d="0" />
+      <laneSection s="0">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <link>
+              <predecessor id="1" />
+              <successor id="1" />
+            </link>
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false" />
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="Campus entry gate to Clockwise roundabout sector 1" id="102" junction="1000" rule="LHT" length="28.3911662893">
+    <link>
+      <predecessor elementType="road" elementId="3" contactPoint="start" />
+      <successor elementType="road" elementId="20" contactPoint="start" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="5.62798055079" y="45.6833280303" hdg="-1.65806278939" length="28.3911662893">
+        <paramPoly3 aU="0" bU="36" cU="-5.30306079707" dU="-4.94804597888" aV="0" bV="0" cV="-3.94037656292" dV="10.9114613897" pRange="normalized" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneOffset s="0" a="-1.625" b="0" c="0" d="0" />
+      <laneSection s="0">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <link>
+              <predecessor id="-1" />
+              <successor id="1" />
+            </link>
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false" />
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="Clockwise roundabout sector 1 to Clockwise roundabout sector 2" id="110" junction="1001" rule="LHT" length="17.6627320302">
+    <link>
+      <predecessor elementType="road" elementId="20" contactPoint="end" />
+      <successor elementType="road" elementId="21" contactPoint="start" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="16.0897814356" y="15.0039639214" hdg="-0.820304748437" length="17.6627320302">
+        <arc curvature="-0.0454545454545" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneOffset s="0" a="-1.625" b="0" c="0" d="0" />
+      <laneSection s="0">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <link>
+              <predecessor id="1" />
+              <successor id="1" />
+            </link>
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false" />
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="Clockwise roundabout sector 1 to Divided engineering corridor carriageway A" id="111" junction="1001" rule="LHT" length="28.1429004999">
+    <link>
+      <predecessor elementType="road" elementId="20" contactPoint="end" />
+      <successor elementType="road" elementId="4" contactPoint="start" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="16.0897814356" y="15.0039639214" hdg="-0.820304748437" length="28.1429004999">
+        <paramPoly3 aU="0" bU="27" cU="-21.8086277991" dU="10.2278587413" aV="0" bV="0" cV="31.1443316968" dV="-9.71682955645" pRange="normalized" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneOffset s="0" a="-1.625" b="0" c="0" d="0" />
+      <laneSection s="0">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <link>
+              <predecessor id="1" />
+              <successor id="1" />
+            </link>
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false" />
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="Divided engineering corridor carriageway B to Clockwise roundabout sector 2" id="112" junction="1001" rule="LHT" length="28.1429004999">
+    <link>
+      <predecessor elementType="road" elementId="34" contactPoint="start" />
+      <successor elementType="road" elementId="21" contactPoint="start" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="44.1749664539" y="13.1252795703" hdg="-2.79252680319" length="28.1429004999">
+        <paramPoly3 aU="0" bU="36" cU="-5.30306079707" dU="-4.94804597888" aV="0" bV="0" cV="-7.39037656292" dV="13.2114613897" pRange="normalized" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneOffset s="0" a="-1.625" b="0" c="0" d="0" />
+      <laneSection s="0">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <link>
+              <predecessor id="-1" />
+              <successor id="1" />
+            </link>
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false" />
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="Clockwise roundabout sector 2 to Clockwise roundabout sector 3" id="120" junction="1002" rule="LHT" length="17.6627320302">
+    <link>
+      <predecessor elementType="road" elementId="21" contactPoint="end" />
+      <successor elementType="road" elementId="22" contactPoint="start" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="8.59608482676" y="-20.251106776" hdg="-2.74016692563" length="17.6627320302">
+        <arc curvature="-0.0454545454545" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneOffset s="0" a="-1.625" b="0" c="0" d="0" />
+      <laneSection s="0">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <link>
+              <predecessor id="1" />
+              <successor id="1" />
+            </link>
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false" />
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="Clockwise roundabout sector 2 to Divided avenue past The Woods and Chavara Hall carriageway A" id="121" junction="1002" rule="LHT" length="28.1429004999">
+    <link>
+      <predecessor elementType="road" elementId="21" contactPoint="end" />
+      <successor elementType="road" elementId="5" contactPoint="start" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="8.59608482676" y="-20.251106776" hdg="-2.74016692563" length="28.1429004999">
+        <paramPoly3 aU="0" bU="27" cU="-21.8086277991" dU="10.2278587413" aV="0" bV="0" cV="31.1443316968" dV="-9.71682955645" pRange="normalized" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneOffset s="0" a="-1.625" b="0" c="0" d="0" />
+      <laneSection s="0">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <link>
+              <predecessor id="1" />
+              <successor id="1" />
+            </link>
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false" />
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="Divided avenue past The Woods and Chavara Hall carriageway B to Clockwise roundabout sector 3" id="122" junction="1002" rule="LHT" length="28.1429004999">
+    <link>
+      <predecessor elementType="road" elementId="35" contactPoint="start" />
+      <successor elementType="road" elementId="22" contactPoint="start" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="-2.775" y="-46" hdg="1.57079632679" length="28.1429004999">
+        <paramPoly3 aU="0" bU="36" cU="-5.30306079707" dU="-4.94804597888" aV="0" bV="0" cV="-7.39037656292" dV="13.2114613897" pRange="normalized" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneOffset s="0" a="-1.625" b="0" c="0" d="0" />
+      <laneSection s="0">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <link>
+              <predecessor id="-1" />
+              <successor id="1" />
+            </link>
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false" />
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="Clockwise roundabout sector 3 to Clockwise roundabout sector 4" id="130" junction="1003" rule="LHT" length="17.6627320302">
+    <link>
+      <predecessor elementType="road" elementId="22" contactPoint="end" />
+      <successor elementType="road" elementId="23" contactPoint="start" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="-17.3362365793" y="-13.5445524572" hdg="2.23402144255" length="17.6627320302">
+        <arc curvature="-0.0454545454545" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneOffset s="0" a="-1.625" b="0" c="0" d="0" />
+      <laneSection s="0">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <link>
+              <predecessor id="1" />
+              <successor id="1" />
+            </link>
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false" />
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="Clockwise roundabout sector 3 to Divided western corridor carriageway A" id="131" junction="1003" rule="LHT" length="28.1429004999">
+    <link>
+      <predecessor elementType="road" elementId="22" contactPoint="end" />
+      <successor elementType="road" elementId="6" contactPoint="start" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="-17.3362365793" y="-13.5445524572" hdg="2.23402144255" length="28.1429004999">
+        <paramPoly3 aU="0" bU="27" cU="-21.8086277991" dU="10.2278587413" aV="0" bV="0" cV="31.1443316968" dV="-9.71682955645" pRange="normalized" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneOffset s="0" a="-1.625" b="0" c="0" d="0" />
+      <laneSection s="0">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <link>
+              <predecessor id="1" />
+              <successor id="1" />
+            </link>
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false" />
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="Divided western corridor carriageway B to Clockwise roundabout sector 4" id="132" junction="1003" rule="LHT" length="28.1429004999">
+    <link>
+      <predecessor elementType="road" elementId="36" contactPoint="start" />
+      <successor elementType="road" elementId="23" contactPoint="start" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="-45.1508108595" y="-9.22523190676" hdg="0.261799387799" length="28.1429004999">
+        <paramPoly3 aU="0" bU="36" cU="-5.30306079707" dU="-4.94804597888" aV="0" bV="0" cV="-7.39037656292" dV="13.2114613897" pRange="normalized" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneOffset s="0" a="-1.625" b="0" c="0" d="0" />
+      <laneSection s="0">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <link>
+              <predecessor id="-1" />
+              <successor id="1" />
+            </link>
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false" />
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="Pappakudath Road northwest to Pappakudath Road northeast" id="140" junction="1004" rule="LHT" length="20.5158040066">
+    <link>
+      <predecessor elementType="road" elementId="1" contactPoint="end" />
+      <successor elementType="road" elementId="2" contactPoint="start" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="13.1596644009" y="102.322760806" hdg="-0.948493455608" length="20.5158040066">
+        <paramPoly3 aU="0" bU="19.1161553913" cU="2.38683646531" dU="-7.00573810064" aV="0" bV="0" cV="18.4815668443" dV="-6.02134892967" pRange="normalized" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneOffset s="0" a="-1.625" b="0" c="0" d="0" />
+      <laneSection s="0">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <link>
+              <predecessor id="1" />
+              <successor id="1" />
+            </link>
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false" />
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="Pappakudath Road northwest to Campus entry gate" id="141" junction="1004" rule="LHT" length="27.3692161496">
+    <link>
+      <predecessor elementType="road" elementId="1" contactPoint="end" />
+      <successor elementType="road" elementId="3" contactPoint="end" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="13.1596644009" y="102.322760806" hdg="-0.948493455608" length="27.3692161496">
+        <paramPoly3 aU="0" bU="26.4633488734" cU="2.2279616021" dU="-5.06363486591" aV="0" bV="0" cV="-14.472296007" dV="2.55416784512" pRange="normalized" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneOffset s="0" a="-1.625" b="0" c="0" d="0" />
+      <laneSection s="0">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <link>
+              <predecessor id="1" />
+              <successor id="-1" />
+            </link>
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false" />
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="Pappakudath Road northeast to Pappakudath Road northwest" id="142" junction="1004" rule="LHT" length="25.0628194736">
+    <link>
+      <predecessor elementType="road" elementId="2" contactPoint="start" />
+      <successor elementType="road" elementId="1" contactPoint="end" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="33.2107406587" y="94.9109017754" hdg="-2.67013270353" length="25.0628194736">
+        <paramPoly3 aU="0" bU="23.3529600619" cU="2.91584241222" dU="-8.55845324121" aV="0" bV="0" cV="-22.5777246293" dV="7.35588920443" pRange="normalized" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneOffset s="0" a="-1.625" b="0" c="0" d="0" />
+      <laneSection s="0">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <link>
+              <predecessor id="-1" />
+              <successor id="-1" />
+            </link>
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false" />
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="Pappakudath Road northeast to Campus entry gate" id="143" junction="1004" rule="LHT" length="25.2205615207">
+    <link>
+      <predecessor elementType="road" elementId="2" contactPoint="start" />
+      <successor elementType="road" elementId="3" contactPoint="end" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="33.2107406587" y="94.9109017754" hdg="-2.67013270353" length="25.2205615207">
+        <paramPoly3 aU="0" bU="24.6118896394" cU="1.59446099541" dU="-3.4768689871" aV="0" bV="0" cV="10.8841448174" dV="-1.44402958253" pRange="normalized" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneOffset s="0" a="-1.625" b="0" c="0" d="0" />
+      <laneSection s="0">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <link>
+              <predecessor id="-1" />
+              <successor id="-1" />
+            </link>
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false" />
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="Campus entry gate to Pappakudath Road northwest" id="144" junction="1004" rule="LHT" length="24.3416463608">
+    <link>
+      <predecessor elementType="road" elementId="3" contactPoint="end" />
+      <successor elementType="road" elementId="1" contactPoint="end" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="14.1554345772" y="77.1749588687" hdg="1.25875420523" length="24.3416463608">
+        <paramPoly3 aU="0" bU="23.5359856956" cU="1.98150553992" dU="-4.503497964" aV="0" bV="0" cV="12.8713774448" dV="-2.27162700211" pRange="normalized" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneOffset s="0" a="-1.625" b="0" c="0" d="0" />
+      <laneSection s="0">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <link>
+              <predecessor id="1" />
+              <successor id="-1" />
+            </link>
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false" />
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="Campus entry gate to Pappakudath Road northeast" id="145" junction="1004" rule="LHT" length="27.7753531585">
+    <link>
+      <predecessor elementType="road" elementId="3" contactPoint="end" />
+      <successor elementType="road" elementId="2" contactPoint="start" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="14.1554345772" y="77.1749588687" hdg="1.25875420523" length="27.7753531585">
+        <paramPoly3 aU="0" bU="27.1050240523" cU="1.75597665455" dU="-3.82906875103" aV="0" bV="0" cV="-11.9866865725" dV="1.5903068452" pRange="normalized" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneOffset s="0" a="-1.625" b="0" c="0" d="0" />
+      <laneSection s="0">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <link>
+              <predecessor id="1" />
+              <successor id="1" />
+            </link>
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false" />
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="Divided engineering corridor carriageway A to RSET and Department of CSE" id="150" junction="1005" rule="LHT" length="35.0038158438">
+    <link>
+      <predecessor elementType="road" elementId="4" contactPoint="end" />
+      <successor elementType="road" elementId="8" contactPoint="start" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="96.5521435004" y="43.105097798" hdg="0.509592264809" length="35.0038158438">
+        <paramPoly3 aU="0" bU="34.1383412624" cU="-1.57965717001" dU="-2.29994910865" aV="0" bV="0" cV="-23.2189621463" dV="7.41278293272" pRange="normalized" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneOffset s="0" a="-1.625" b="0" c="0" d="0" />
+      <laneSection s="0">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <link>
+              <predecessor id="1" />
+              <successor id="1" />
+            </link>
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false" />
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="Divided engineering corridor carriageway A to Amphitheater, parking and football ground" id="151" junction="1005" rule="LHT" length="33.0290028537">
+    <link>
+      <predecessor elementType="road" elementId="4" contactPoint="end" />
+      <successor elementType="road" elementId="9" contactPoint="start" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="96.5521435004" y="43.105097798" hdg="0.509592264809" length="33.0290028537">
+        <paramPoly3 aU="0" bU="32.6613412743" cU="0.894846241219" dU="-2.06153531003" aV="0" bV="0" cV="9.59103633557" dV="-0.939441321268" pRange="normalized" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneOffset s="0" a="-1.625" b="0" c="0" d="0" />
+      <laneSection s="0">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <link>
+              <predecessor id="1" />
+              <successor id="1" />
+            </link>
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false" />
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="RSET and Department of CSE to Divided engineering corridor carriageway B" id="152" junction="1005" rule="LHT" length="31.4029244342">
+    <link>
+      <predecessor elementType="road" elementId="8" contactPoint="start" />
+      <successor elementType="road" elementId="34" contactPoint="end" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="129.78405712" y="40.9431010271" hdg="2.86329299458" length="31.4029244342">
+        <paramPoly3 aU="0" bU="30.6421774476" cU="2.94148375199" dU="-4.97065127951" aV="0" bV="0" cV="11.1747657669" dV="-0.209424821708" pRange="normalized" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneOffset s="0" a="-1.625" b="0" c="0" d="0" />
+      <laneSection s="0">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <link>
+              <predecessor id="-1" />
+              <successor id="-1" />
+            </link>
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false" />
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="RSET and Department of CSE to Amphitheater, parking and football ground" id="153" junction="1005" rule="LHT" length="29.9905005746">
+    <link>
+      <predecessor elementType="road" elementId="8" contactPoint="start" />
+      <successor elementType="road" elementId="9" contactPoint="start" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="129.78405712" y="40.9431010271" hdg="2.86329299458" length="29.9905005746">
+        <paramPoly3 aU="0" bU="26.9833165617" cU="2.31839474935" dU="-12.8361227582" aV="0" bV="0" cV="-38.0422427608" dV="16.6650641285" pRange="normalized" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneOffset s="0" a="-1.625" b="0" c="0" d="0" />
+      <laneSection s="0">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <link>
+              <predecessor id="-1" />
+              <successor id="1" />
+            </link>
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false" />
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="Amphitheater, parking and football ground to Divided engineering corridor carriageway B" id="154" junction="1005" rule="LHT" length="35.4351669589">
+    <link>
+      <predecessor elementType="road" elementId="9" contactPoint="start" />
+      <successor elementType="road" elementId="34" contactPoint="end" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="122.618253676" y="64.360220247" hdg="-2.1072317844" length="35.4351669589">
+        <paramPoly3 aU="0" bU="35.0262300335" cU="2.75016960427" dU="-3.40449077712" aV="0" bV="0" cV="-2.6671988673" dV="-4.07139680499" pRange="normalized" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneOffset s="0" a="-1.625" b="0" c="0" d="0" />
+      <laneSection s="0">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <link>
+              <predecessor id="-1" />
+              <successor id="-1" />
+            </link>
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false" />
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="Amphitheater, parking and football ground to RSET and Department of CSE" id="155" junction="1005" rule="LHT" length="24.2670649712">
+    <link>
+      <predecessor elementType="road" elementId="9" contactPoint="start" />
+      <successor elementType="road" elementId="8" contactPoint="start" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="122.618253676" y="64.360220247" hdg="-2.1072317844" length="24.2670649712">
+        <paramPoly3 aU="0" bU="21.8337768159" cU="1.87594854816" dU="-10.386456344" aV="0" bV="0" cV="30.7821996646" dV="-13.4846763545" pRange="normalized" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneOffset s="0" a="-1.625" b="0" c="0" d="0" />
+      <laneSection s="0">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <link>
+              <predecessor id="-1" />
+              <successor id="1" />
+            </link>
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false" />
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="Divided avenue past The Woods and Chavara Hall carriageway A to Innovation and Entrepreneurship to Auditorium" id="160" junction="1006" rule="LHT" length="28.8673831435">
+    <link>
+      <predecessor elementType="road" elementId="5" contactPoint="end" />
+      <successor elementType="road" elementId="14" contactPoint="start" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="35.5434956749" y="-164.194540046" hdg="-0.432407775571" length="28.8673831435">
+        <paramPoly3 aU="0" bU="28.7010454308" cU="1.03111014534" dU="-1.33479389901" aV="0" bV="0" cV="2.11390107993" dV="2.05021450439" pRange="normalized" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneOffset s="0" a="-1.625" b="0" c="0" d="0" />
+      <laneSection s="0">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <link>
+              <predecessor id="1" />
+              <successor id="1" />
+            </link>
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false" />
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="Divided avenue past The Woods and Chavara Hall carriageway A to Auditorium south perimeter and Chavara return" id="161" junction="1006" rule="LHT" length="28.9175570955">
+    <link>
+      <predecessor elementType="road" elementId="5" contactPoint="end" />
+      <successor elementType="road" elementId="15" contactPoint="end" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="35.5434956749" y="-164.194540046" hdg="-0.432407775571" length="28.9175570955">
+        <paramPoly3 aU="0" bU="27.5042559228" cU="1.40850703268" dU="-6.46924123005" aV="0" bV="0" cV="-22.4500970172" dV="6.55127862004" pRange="normalized" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneOffset s="0" a="-1.625" b="0" c="0" d="0" />
+      <laneSection s="0">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <link>
+              <predecessor id="1" />
+              <successor id="-1" />
+            </link>
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false" />
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="Innovation and Entrepreneurship to Auditorium to Divided avenue past The Woods and Chavara Hall carriageway B" id="162" junction="1006" rule="LHT" length="30.4937887065">
+    <link>
+      <predecessor elementType="road" elementId="14" contactPoint="start" />
+      <successor elementType="road" elementId="35" contactPoint="end" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="62.8694239622" y="-175.557509732" hdg="3.07917384359" length="30.4937887065">
+        <paramPoly3 aU="0" bU="30.3185383372" cU="1.06127291468" dU="-1.39138694004" aV="0" bV="0" cV="-2.42223369207" dV="-2.03962401487" pRange="normalized" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneOffset s="0" a="-1.625" b="0" c="0" d="0" />
+      <laneSection s="0">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <link>
+              <predecessor id="-1" />
+              <successor id="-1" />
+            </link>
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false" />
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="Innovation and Entrepreneurship to Auditorium to Auditorium south perimeter and Chavara return" id="163" junction="1006" rule="LHT" length="20.136362818">
+    <link>
+      <predecessor elementType="road" elementId="14" contactPoint="start" />
+      <successor elementType="road" elementId="15" contactPoint="end" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="62.8694239622" y="-175.557509732" hdg="3.07917384359" length="20.136362818">
+        <paramPoly3 aU="0" bU="18.4646059089" cU="2.19032571578" dU="-7.84911993322" aV="0" bV="0" cV="21.4558360245" dV="-8.15347314065" pRange="normalized" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneOffset s="0" a="-1.625" b="0" c="0" d="0" />
+      <laneSection s="0">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <link>
+              <predecessor id="-1" />
+              <successor id="-1" />
+            </link>
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false" />
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="Auditorium south perimeter and Chavara return to Divided avenue past The Woods and Chavara Hall carriageway B" id="164" junction="1006" rule="LHT" length="23.840876463">
+    <link>
+      <predecessor elementType="road" elementId="15" contactPoint="end" />
+      <successor elementType="road" elementId="35" contactPoint="end" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="46.0097382409" y="-187.955917997" hdg="1.54641091762" length="23.840876463">
+        <paramPoly3 aU="0" bU="22.6750205778" cU="0.866816512458" dU="-5.13710762589" aV="0" bV="0" cV="18.9205791822" dV="-5.67586357382" pRange="normalized" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneOffset s="0" a="-1.625" b="0" c="0" d="0" />
+      <laneSection s="0">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <link>
+              <predecessor id="1" />
+              <successor id="-1" />
+            </link>
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false" />
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="Auditorium south perimeter and Chavara return to Innovation and Entrepreneurship to Auditorium" id="165" junction="1006" rule="LHT" length="25.2430950866">
+    <link>
+      <predecessor elementType="road" elementId="15" contactPoint="end" />
+      <successor elementType="road" elementId="14" contactPoint="start" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="46.0097382409" y="-187.955917997" hdg="1.54641091762" length="25.2430950866">
+        <paramPoly3 aU="0" bU="23.1473681174" cU="2.74580870506" dU="-9.83971547447" aV="0" bV="0" cV="-26.8971965704" dV="10.2212549324" pRange="normalized" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneOffset s="0" a="-1.625" b="0" c="0" d="0" />
+      <laneSection s="0">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <link>
+              <predecessor id="1" />
+              <successor id="1" />
+            </link>
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false" />
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="Divided western corridor carriageway A to Divided approach to TRUE CODE carriageway A" id="170" junction="1007" rule="LHT" length="27.8954967645">
+    <link>
+      <predecessor elementType="road" elementId="6" contactPoint="end" />
+      <successor elementType="road" elementId="7" contactPoint="start" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="-70.6316712735" y="-23.5545963422" hdg="-2.82797200137" length="27.8954967645">
+        <paramPoly3 aU="0" bU="27.8938548686" cU="-0.00454285998432" dU="-0.00323018606559" aV="0" bV="0" cV="0.952108622621" dV="-0.293640691312" pRange="normalized" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneOffset s="0" a="-1.625" b="0" c="0" d="0" />
+      <laneSection s="0">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <link>
+              <predecessor id="1" />
+              <successor id="1" />
+            </link>
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false" />
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="Divided western corridor carriageway A to South-facing dead-end spur" id="171" junction="1007" rule="LHT" length="23.6030589206">
+    <link>
+      <predecessor elementType="road" elementId="6" contactPoint="end" />
+      <successor elementType="road" elementId="10" contactPoint="start" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="-70.6316712735" y="-23.5545963422" hdg="-2.82797200137" length="23.6030589206">
+        <paramPoly3 aU="0" bU="22.2364639264" cU="-7.45991080198" dU="-0.15219624447" aV="0" bV="0" cV="29.1004976403" dV="-12.349721127" pRange="normalized" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneOffset s="0" a="-1.625" b="0" c="0" d="0" />
+      <laneSection s="0">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <link>
+              <predecessor id="1" />
+              <successor id="1" />
+            </link>
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false" />
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="Divided approach to TRUE CODE carriageway B to Divided western corridor carriageway B" id="172" junction="1007" rule="LHT" length="28.0991426631">
+    <link>
+      <predecessor elementType="road" elementId="37" contactPoint="start" />
+      <successor elementType="road" elementId="36" contactPoint="end" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="-98.8591290726" y="-27.5710129891" hdg="0.350314212235" length="28.0991426631">
+        <paramPoly3 aU="0" bU="28.0974899037" cU="0.0116549888612" dU="-0.0140744431262" aV="0" bV="0" cV="-0.0753980373289" dV="-0.29332317146" pRange="normalized" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneOffset s="0" a="-1.625" b="0" c="0" d="0" />
+      <laneSection s="0">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <link>
+              <predecessor id="-1" />
+              <successor id="-1" />
+            </link>
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false" />
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="Divided approach to TRUE CODE carriageway B to South-facing dead-end spur" id="173" junction="1007" rule="LHT" length="28.552584069">
+    <link>
+      <predecessor elementType="road" elementId="37" contactPoint="start" />
+      <successor elementType="road" elementId="10" contactPoint="start" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="-98.8591290726" y="-27.5710129891" hdg="0.350314212235" length="28.552584069">
+        <paramPoly3 aU="0" bU="25.4861315213" cU="-4.23826297916" dU="-8.58542209946" aV="0" bV="0" cV="-42.4157316919" dV="20.2977446675" pRange="normalized" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneOffset s="0" a="-1.625" b="0" c="0" d="0" />
+      <laneSection s="0">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <link>
+              <predecessor id="-1" />
+              <successor id="1" />
+            </link>
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false" />
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="South-facing dead-end spur to Divided western corridor carriageway B" id="174" junction="1007" rule="LHT" length="29.4202581571">
+    <link>
+      <predecessor elementType="road" elementId="10" contactPoint="start" />
+      <successor elementType="road" elementId="36" contactPoint="end" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="-82.625" y="-44" hdg="1.57079632679" length="29.4202581571">
+        <paramPoly3 aU="0" bU="27.7030914699" cU="13.2213541005" dU="-15.1997552674" aV="0" bV="0" cV="-4.49157019572" dV="-5.78955745671" pRange="normalized" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneOffset s="0" a="-1.625" b="0" c="0" d="0" />
+      <laneSection s="0">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <link>
+              <predecessor id="-1" />
+              <successor id="-1" />
+            </link>
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false" />
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="South-facing dead-end spur to Divided approach to TRUE CODE carriageway A" id="175" junction="1007" rule="LHT" length="20.3861613637">
+    <link>
+      <predecessor elementType="road" elementId="10" contactPoint="start" />
+      <successor elementType="road" elementId="7" contactPoint="start" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="-82.625" y="-44" hdg="1.57079632679" length="20.3861613637">
+        <paramPoly3 aU="0" bU="18.1970352189" cU="3.49922386505" dU="-10.4801924001" aV="0" bV="0" cV="25.8963876535" dV="-11.5669794697" pRange="normalized" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneOffset s="0" a="-1.625" b="0" c="0" d="0" />
+      <laneSection s="0">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <link>
+              <predecessor id="-1" />
+              <successor id="1" />
+            </link>
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false" />
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="Divided approach to TRUE CODE carriageway A to College of Social Sciences and water body" id="180" junction="1008" rule="LHT" length="24.047074612">
+    <link>
+      <predecessor elementType="road" elementId="7" contactPoint="end" />
+      <successor elementType="road" elementId="12" contactPoint="start" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="-116.915316464" y="-41.6565662447" hdg="-2.75406884781" length="24.047074612">
+        <paramPoly3 aU="0" bU="22.3324375794" cU="1.03961075385" dU="-7.30652734152" aV="0" bV="0" cV="-24.3444609987" dV="8.83198848455" pRange="normalized" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneOffset s="0" a="-1.625" b="0" c="0" d="0" />
+      <laneSection s="0">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <link>
+              <predecessor id="1" />
+              <successor id="1" />
+            </link>
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false" />
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="Divided approach to TRUE CODE carriageway A to MBA College and RCBS return" id="181" junction="1008" rule="LHT" length="23.6248702222">
+    <link>
+      <predecessor elementType="road" elementId="7" contactPoint="end" />
+      <successor elementType="road" elementId="13" contactPoint="end" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="-116.915316464" y="-41.6565662447" hdg="-2.75406884781" length="23.6248702222">
+        <paramPoly3 aU="0" bU="23.0062822532" cU="2.3544409708" dU="-4.01525621484" aV="0" bV="0" cV="8.90248232427" dV="-0.319938338064" pRange="normalized" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneOffset s="0" a="-1.625" b="0" c="0" d="0" />
+      <laneSection s="0">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <link>
+              <predecessor id="1" />
+              <successor id="-1" />
+            </link>
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false" />
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="College of Social Sciences and water body to Divided approach to TRUE CODE carriageway B" id="182" junction="1008" rule="LHT" length="17.7386844947">
+    <link>
+      <predecessor elementType="road" elementId="12" contactPoint="start" />
+      <successor elementType="road" elementId="37" contactPoint="end" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="-134.798497393" y="-31.8092228398" hdg="-1.07144960511" length="17.7386844947">
+        <paramPoly3 aU="0" bU="16.4732139408" cU="0.294331733828" dU="-5.07454373477" aV="0" bV="0" cV="18.4400780687" dV="-6.83660948499" pRange="normalized" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneOffset s="0" a="-1.625" b="0" c="0" d="0" />
+      <laneSection s="0">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <link>
+              <predecessor id="-1" />
+              <successor id="-1" />
+            </link>
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false" />
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="College of Social Sciences and water body to MBA College and RCBS return" id="183" junction="1008" rule="LHT" length="26.6559774713">
+    <link>
+      <predecessor elementType="road" elementId="12" contactPoint="start" />
+      <successor elementType="road" elementId="13" contactPoint="end" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="-134.798497393" y="-31.8092228398" hdg="-1.07144960511" length="26.6559774713">
+        <paramPoly3 aU="0" bU="25.8957991049" cU="1.40015083042" dU="-3.94061221645" aV="0" bV="0" cV="-13.9140912515" dV="2.72835876234" pRange="normalized" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneOffset s="0" a="-1.625" b="0" c="0" d="0" />
+      <laneSection s="0">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <link>
+              <predecessor id="-1" />
+              <successor id="-1" />
+            </link>
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false" />
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="MBA College and RCBS return to Divided approach to TRUE CODE carriageway B" id="184" junction="1008" rule="LHT" length="27.2690070928">
+    <link>
+      <predecessor elementType="road" elementId="13" contactPoint="end" />
+      <successor elementType="road" elementId="37" contactPoint="end" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="-136.474329532" y="-56.5189329461" hdg="1.20906708527" length="27.2690070928">
+        <paramPoly3 aU="0" bU="26.5507679611" cU="3.47308365919" dU="-5.13780625089" aV="0" bV="0" cV="-8.32020934326" dV="-0.933331881384" pRange="normalized" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneOffset s="0" a="-1.625" b="0" c="0" d="0" />
+      <laneSection s="0">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <link>
+              <predecessor id="1" />
+              <successor id="-1" />
+            </link>
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false" />
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="MBA College and RCBS return to College of Social Sciences and water body" id="185" junction="1008" rule="LHT" length="23.8640164549">
+    <link>
+      <predecessor elementType="road" elementId="13" contactPoint="end" />
+      <successor elementType="road" elementId="12" contactPoint="start" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="-136.474329532" y="-56.5189329461" hdg="1.20906708527" length="23.8640164549">
+        <paramPoly3 aU="0" bU="23.1833543244" cU="2.24185797896" dU="-4.18676466352" aV="0" bV="0" cV="10.2992793092" dV="-1.00432048306" pRange="normalized" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneOffset s="0" a="-1.625" b="0" c="0" d="0" />
+      <laneSection s="0">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <link>
+              <predecessor id="1" />
+              <successor id="1" />
+            </link>
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false" />
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="Innovation and Entrepreneurship to Auditorium to Auditorium south perimeter and Chavara return" id="190" junction="1009" rule="LHT" length="23.812736398">
+    <link>
+      <predecessor elementType="road" elementId="14" contactPoint="end" />
+      <successor elementType="road" elementId="15" contactPoint="start" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="158.226915846" y="-206.493286266" hdg="-1.11934323524" length="23.812736398">
+        <paramPoly3 aU="0" bU="23.1118289104" cU="1.77068622169" dU="-3.95380114132" aV="0" bV="0" cV="-11.6577936743" dV="1.85240911901" pRange="normalized" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneOffset s="0" a="-1.625" b="0" c="0" d="0" />
+      <laneSection s="0">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <link>
+              <predecessor id="1" />
+              <successor id="1" />
+            </link>
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false" />
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="Auditorium south perimeter and Chavara return to Innovation and Entrepreneurship to Auditorium" id="191" junction="1009" rule="LHT" length="20.9714261082">
+    <link>
+      <predecessor elementType="road" elementId="15" contactPoint="start" />
+      <successor elementType="road" elementId="14" contactPoint="end" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="155.573435187" y="-228.263522286" hdg="1.14596416388" length="20.9714261082">
+        <paramPoly3 aU="0" bU="20.3541501539" cU="1.55940983171" dU="-3.48203780935" aV="0" bV="0" cV="10.2667981764" dV="-1.63138164016" pRange="normalized" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneOffset s="0" a="-1.625" b="0" c="0" d="0" />
+      <laneSection s="0">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <link>
+              <predecessor id="-1" />
+              <successor id="-1" />
+            </link>
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false" />
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="College of Social Sciences and water body to MBA College and RCBS return" id="200" junction="1010" rule="LHT" length="21.9782478389">
+    <link>
+      <predecessor elementType="road" elementId="12" contactPoint="end" />
+      <successor elementType="road" elementId="13" contactPoint="start" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="-186.940494819" y="-61.9312117298" hdg="-1.51955915939" length="21.9782478389">
+        <paramPoly3 aU="0" bU="21.9780885296" cU="0.000477911478551" dU="-0.000955843743178" aV="0" bV="0" cV="0.144947142783" dV="-6.3037240462e-06" pRange="normalized" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneOffset s="0" a="-1.625" b="0" c="0" d="0" />
+      <laneSection s="0">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <link>
+              <predecessor id="1" />
+              <successor id="1" />
+            </link>
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false" />
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="MBA College and RCBS return to College of Social Sciences and water body" id="201" junction="1010" rule="LHT" length="22.021114273">
+    <link>
+      <predecessor elementType="road" elementId="13" contactPoint="start" />
+      <successor elementType="road" elementId="12" contactPoint="end" />
+    </link>
+    <type s="0" type="town">
+      <speed max="20" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0" x="-188.913423569" y="-84.0817996004" hdg="1.63522316622" length="22.021114273">
+        <paramPoly3 aU="0" bU="22.0209546529" cU="0.000478843598376" dU="-0.000957708023396" aV="0" bV="0" cV="-0.145229848083" dV="6.31601891371e-06" pRange="normalized" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneOffset s="0" a="-1.625" b="0" c="0" d="0" />
+      <laneSection s="0">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <link>
+              <predecessor id="-1" />
+              <successor id="-1" />
+            </link>
+            <width sOffset="0" a="3.25" b="0" c="0" d="0" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false" />
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <junction name="Pappakudath Road and campus entrance" id="1004" type="default">
+    <connection id="0" incomingRoad="1" connectingRoad="140" contactPoint="start">
+      <laneLink from="1" to="1" />
+    </connection>
+    <connection id="1" incomingRoad="1" connectingRoad="141" contactPoint="start">
+      <laneLink from="1" to="1" />
+    </connection>
+    <connection id="2" incomingRoad="2" connectingRoad="142" contactPoint="start">
+      <laneLink from="-1" to="1" />
+    </connection>
+    <connection id="3" incomingRoad="2" connectingRoad="143" contactPoint="start">
+      <laneLink from="-1" to="1" />
+    </connection>
+    <connection id="4" incomingRoad="3" connectingRoad="144" contactPoint="start">
+      <laneLink from="1" to="1" />
+    </connection>
+    <connection id="5" incomingRoad="3" connectingRoad="145" contactPoint="start">
+      <laneLink from="1" to="1" />
+    </connection>
+  </junction>
+  <junction name="Engineering corridor and football ground access" id="1005" type="default">
+    <connection id="0" incomingRoad="4" connectingRoad="150" contactPoint="start">
+      <laneLink from="1" to="1" />
+    </connection>
+    <connection id="1" incomingRoad="4" connectingRoad="151" contactPoint="start">
+      <laneLink from="1" to="1" />
+    </connection>
+    <connection id="2" incomingRoad="8" connectingRoad="152" contactPoint="start">
+      <laneLink from="-1" to="1" />
+    </connection>
+    <connection id="3" incomingRoad="8" connectingRoad="153" contactPoint="start">
+      <laneLink from="-1" to="1" />
+    </connection>
+    <connection id="4" incomingRoad="9" connectingRoad="154" contactPoint="start">
+      <laneLink from="-1" to="1" />
+    </connection>
+    <connection id="5" incomingRoad="9" connectingRoad="155" contactPoint="start">
+      <laneLink from="-1" to="1" />
+    </connection>
+  </junction>
+  <junction name="Chavara Hall and southeast loop" id="1006" type="default">
+    <connection id="0" incomingRoad="5" connectingRoad="160" contactPoint="start">
+      <laneLink from="1" to="1" />
+    </connection>
+    <connection id="1" incomingRoad="5" connectingRoad="161" contactPoint="start">
+      <laneLink from="1" to="1" />
+    </connection>
+    <connection id="2" incomingRoad="14" connectingRoad="162" contactPoint="start">
+      <laneLink from="-1" to="1" />
+    </connection>
+    <connection id="3" incomingRoad="14" connectingRoad="163" contactPoint="start">
+      <laneLink from="-1" to="1" />
+    </connection>
+    <connection id="4" incomingRoad="15" connectingRoad="164" contactPoint="start">
+      <laneLink from="1" to="1" />
+    </connection>
+    <connection id="5" incomingRoad="15" connectingRoad="165" contactPoint="start">
+      <laneLink from="1" to="1" />
+    </connection>
+  </junction>
+  <junction name="Western corridor and south-facing spur" id="1007" type="default">
+    <connection id="0" incomingRoad="6" connectingRoad="170" contactPoint="start">
+      <laneLink from="1" to="1" />
+    </connection>
+    <connection id="1" incomingRoad="6" connectingRoad="171" contactPoint="start">
+      <laneLink from="1" to="1" />
+    </connection>
+    <connection id="2" incomingRoad="37" connectingRoad="172" contactPoint="start">
+      <laneLink from="-1" to="1" />
+    </connection>
+    <connection id="3" incomingRoad="37" connectingRoad="173" contactPoint="start">
+      <laneLink from="-1" to="1" />
+    </connection>
+    <connection id="4" incomingRoad="10" connectingRoad="174" contactPoint="start">
+      <laneLink from="-1" to="1" />
+    </connection>
+    <connection id="5" incomingRoad="10" connectingRoad="175" contactPoint="start">
+      <laneLink from="-1" to="1" />
+    </connection>
+  </junction>
+  <junction name="TRUE CODE split" id="1008" type="default">
+    <connection id="0" incomingRoad="7" connectingRoad="180" contactPoint="start">
+      <laneLink from="1" to="1" />
+    </connection>
+    <connection id="1" incomingRoad="7" connectingRoad="181" contactPoint="start">
+      <laneLink from="1" to="1" />
+    </connection>
+    <connection id="2" incomingRoad="12" connectingRoad="182" contactPoint="start">
+      <laneLink from="-1" to="1" />
+    </connection>
+    <connection id="3" incomingRoad="12" connectingRoad="183" contactPoint="start">
+      <laneLink from="-1" to="1" />
+    </connection>
+    <connection id="4" incomingRoad="13" connectingRoad="184" contactPoint="start">
+      <laneLink from="1" to="1" />
+    </connection>
+    <connection id="5" incomingRoad="13" connectingRoad="185" contactPoint="start">
+      <laneLink from="1" to="1" />
+    </connection>
+  </junction>
+  <junction name="Auditorium perimeter bend" id="1009" type="default">
+    <connection id="0" incomingRoad="14" connectingRoad="190" contactPoint="start">
+      <laneLink from="1" to="1" />
+    </connection>
+    <connection id="1" incomingRoad="15" connectingRoad="191" contactPoint="start">
+      <laneLink from="-1" to="1" />
+    </connection>
+  </junction>
+  <junction name="Water body perimeter bend" id="1010" type="default">
+    <connection id="0" incomingRoad="12" connectingRoad="200" contactPoint="start">
+      <laneLink from="1" to="1" />
+    </connection>
+    <connection id="1" incomingRoad="13" connectingRoad="201" contactPoint="start">
+      <laneLink from="-1" to="1" />
+    </connection>
+  </junction>
+  <junction name="North roundabout junction" id="1000" type="default">
+    <connection id="0" incomingRoad="23" connectingRoad="100" contactPoint="start">
+      <laneLink from="1" to="1" />
+    </connection>
+    <connection id="1" incomingRoad="23" connectingRoad="101" contactPoint="start">
+      <laneLink from="1" to="1" />
+    </connection>
+    <connection id="2" incomingRoad="3" connectingRoad="102" contactPoint="start">
+      <laneLink from="-1" to="1" />
+    </connection>
+  </junction>
+  <junction name="East roundabout junction" id="1001" type="default">
+    <connection id="0" incomingRoad="20" connectingRoad="110" contactPoint="start">
+      <laneLink from="1" to="1" />
+    </connection>
+    <connection id="1" incomingRoad="20" connectingRoad="111" contactPoint="start">
+      <laneLink from="1" to="1" />
+    </connection>
+    <connection id="2" incomingRoad="34" connectingRoad="112" contactPoint="start">
+      <laneLink from="-1" to="1" />
+    </connection>
+  </junction>
+  <junction name="South roundabout junction" id="1002" type="default">
+    <connection id="0" incomingRoad="21" connectingRoad="120" contactPoint="start">
+      <laneLink from="1" to="1" />
+    </connection>
+    <connection id="1" incomingRoad="21" connectingRoad="121" contactPoint="start">
+      <laneLink from="1" to="1" />
+    </connection>
+    <connection id="2" incomingRoad="35" connectingRoad="122" contactPoint="start">
+      <laneLink from="-1" to="1" />
+    </connection>
+  </junction>
+  <junction name="West roundabout junction" id="1003" type="default">
+    <connection id="0" incomingRoad="22" connectingRoad="130" contactPoint="start">
+      <laneLink from="1" to="1" />
+    </connection>
+    <connection id="1" incomingRoad="22" connectingRoad="131" contactPoint="start">
+      <laneLink from="1" to="1" />
+    </connection>
+    <connection id="2" incomingRoad="36" connectingRoad="132" contactPoint="start">
+      <laneLink from="-1" to="1" />
+    </connection>
+  </junction>
+</OpenDRIVE>
